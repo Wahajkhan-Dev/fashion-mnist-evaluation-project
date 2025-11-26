@@ -1,0 +1,14 @@
+{
+  "dark": {
+    "count": 3300,
+    "accuracy": 0.9481818181818182
+  },
+  "medium": {
+    "count": 3300,
+    "accuracy": 0.93
+  },
+  "bright": {
+    "count": 3400,
+    "accuracy": 0.8973529411764706
+  }
+}

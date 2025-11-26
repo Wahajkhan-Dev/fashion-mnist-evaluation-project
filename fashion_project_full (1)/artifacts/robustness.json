@@ -1,0 +1,6 @@
+{
+  "clean_accuracy": 0.9249,
+  "noisy_accuracy": 0.7622,
+  "noise_std": 0.1,
+  "blur_radius": 1.0
+}
