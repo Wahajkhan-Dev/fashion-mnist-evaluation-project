@@ -20,7 +20,4 @@ Quickstart:
 
 5. Create summary:
    python generate_summary.py
-   # summary at artifacts/one_on_one_summary.md
 
-6. Optional: Launch dashboard:
-   streamlit run dashboard_streamlit.py
